@@ -1,0 +1,2 @@
+env_type,algorithm,num_training_seeds,num_policies,num_pairings,opponents_per_policy,test_timesteps_per_pairing,total_test_timesteps,mean_price,std_mean_price,mean_profit,std_mean_profit,collusion,std_collusion,rpdi,std_rpdi,dispersion_cv,std_dispersion_cv
+edgeworth,DQN,50,100,4900,98,10000,49000000,0.2539482886297375,0.04233844091080986,0.0778391701686797,0.02568323225173551,0.6227133613494376,0.2054658580138841,0.507896577259475,0.08467688182161973,0.1237858044460442,0.05371567345678591

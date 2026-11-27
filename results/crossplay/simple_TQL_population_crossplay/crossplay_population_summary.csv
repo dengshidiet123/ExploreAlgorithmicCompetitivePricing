@@ -1,0 +1,2 @@
+env_type,algorithm,num_training_seeds,num_policies,num_pairings,opponents_per_policy,test_timesteps_per_pairing,total_test_timesteps,mean_price,std_mean_price,mean_profit,std_mean_profit,collusion,std_collusion,rpdi,std_rpdi,dispersion_cv,std_dispersion_cv
+simple,TQL,50,100,4900,98,10000,49000000,0.2551321953352769,0.08378827179085098,0.0555786937213661,0.006667708575541707,0.4446295497709288,0.053341668604333654,0.5102643906705538,0.16757654358170196,0.54838037073911,0.05226460709798388

@@ -1,0 +1,2 @@
+env_type,algorithm,num_training_seeds,num_policies,num_pairings,opponents_per_policy,test_timesteps_per_pairing,total_test_timesteps,mean_price,std_mean_price,mean_profit,std_mean_profit,collusion,std_collusion,rpdi,std_rpdi,dispersion_cv,std_dispersion_cv
+edgeworth,PPO,50,100,4900,98,10000,49000000,0.14877009402332356,0.01763188679070105,0.05845675072886297,0.013357450249113008,0.4676540058309038,0.10685960199290406,0.2975401880466471,0.0352637735814021,0.045878354205006036,0.06019463154087466

@@ -1,0 +1,2 @@
+env_type,algorithm,num_training_seeds,num_policies,num_pairings,opponents_per_policy,test_timesteps_per_pairing,total_test_timesteps,mean_price,std_mean_price,mean_profit,std_mean_profit,collusion,std_collusion,rpdi,std_rpdi,dispersion_cv,std_dispersion_cv
+calvano,PPO,50,100,4900,98,10000,49000000,1.5002758746994216,0.03066747870450676,0.2329956586495203,0.0021191275678866532,0.0878898802668718,0.018497357608355414,0.06049963527696835,0.06784002023301747,0.018315798585303886,0.006636363274903221

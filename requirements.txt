@@ -1,0 +1,25 @@
+# Python 3.11 (experiments were run with Python 3.11.9)
+
+# --- numerics / plotting ---
+numpy>=1.24,<2.0
+pandas>=2.0,<2.3
+matplotlib>=3.7,<3.9
+seaborn>=0.12,<0.14
+
+# --- environments ---
+gymnasium>=0.28,<0.30
+
+# --- deep learning (install the CPU or CUDA wheel that matches your machine) ---
+torch
+
+# --- Ray RLlib (the code uses the old RLlib API stack of Ray 2.10) ---
+ray[rllib]>=2.10,<2.11
+
+# --- RLlib dependencies that are sometimes missing in minimal installs ---
+pyarrow>=12,<16
+lz4>=4.3,<5
+dm-tree>=0.1.8
+protobuf>=4,<5
+grpcio>=1.57,<2
+msgpack>=1.0,<2
+cloudpickle>=2.2.1

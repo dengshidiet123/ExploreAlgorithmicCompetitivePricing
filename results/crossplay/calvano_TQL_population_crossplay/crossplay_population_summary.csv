@@ -1,0 +1,2 @@
+env_type,algorithm,num_training_seeds,num_policies,num_pairings,opponents_per_policy,test_timesteps_per_pairing,total_test_timesteps,mean_price,std_mean_price,mean_profit,std_mean_profit,collusion,std_collusion,rpdi,std_rpdi,dispersion_cv,std_dispersion_cv
+calvano,TQL,50,100,4900,98,10000,49000000,1.5385051293532985,0.05298967814277781,0.24007706733173162,0.006284716239342457,0.14970180265925745,0.05485778464110564,0.14506718104956304,0.11721931469721587,0.04777247939854663,0.010754275208334448

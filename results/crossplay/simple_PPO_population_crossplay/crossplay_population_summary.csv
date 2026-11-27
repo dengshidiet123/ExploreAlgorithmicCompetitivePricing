@@ -1,0 +1,2 @@
+env_type,algorithm,num_training_seeds,num_policies,num_pairings,opponents_per_policy,test_timesteps_per_pairing,total_test_timesteps,mean_price,std_mean_price,mean_profit,std_mean_profit,collusion,std_collusion,rpdi,std_rpdi,dispersion_cv,std_dispersion_cv
+simple,PPO,50,100,4900,98,10000,49000000,0.07144407434402329,2.5867145725916175e-05,0.03316392674927115,5.880142776330378e-06,0.2653114139941692,4.704114221064303e-05,0.14288814868804658,5.173429145183235e-05,0.00014165800974404863,8.951143854738286e-05

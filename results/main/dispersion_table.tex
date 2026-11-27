@@ -1,0 +1,27 @@
+\DIFadd{\begin{table}[htbp]
+    \centering
+    \caption{Price dispersion (\gls{acr:cv}) by algorithmic pairing and demand specification.
+    The \gls{acr:cv} measures the relative absolute difference between the agents' mean prices across 1,000 evaluation points. Lower values signify strategic symmetry, while larger values indicate systematic pricing asymmetry. We report the mean and standard deviation across 50 independent random seeds.}
+    \label{tab:cv_demand_algorithms}
+    \begin{tabular}{lcccccc}
+        \toprule
+        & \multicolumn{2}{c}{Logit} & \multicolumn{2}{c}{Standard} & \multicolumn{2}{c}{Edgeworth} \\
+        \cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7}
+        Scenario 
+        & Mean CV & Std.\ CV 
+        & Mean CV & Std.\ CV 
+        & Mean CV & Std.\ CV \\
+        \midrule
+        TQL vs TQL & 0.029 & 0.025 & 0.009 & 0.046 & 0.000 & 0.000 \\
+        DQN vs DQN & 0.028 & 0.027 & 0.032 & 0.137 & 0.038 & 0.181 \\
+        PPO vs PPO & 0.017 & 0.019 & 0.013 & 0.094 & 0.004 & 0.026 \\
+        TQL vs DQN & 0.082 & 0.063 & 0.391 & 0.235 & 0.352 & 0.239 \\
+        TQL vs PPO & 0.098 & 0.052 & 0.411 & 0.220 & 0.278 & 0.181 \\
+        MBR vs TQL & 0.059 & 0.011 & 0.333 & 0.007 & 0.335 & 0.010 \\
+        MBR vs DQN & 0.058 & 0.030 & 0.327 & 0.094 & 0.330 & 0.104 \\
+        MBR vs PPO & 0.070 & 0.003 & 0.326 & 0.095 & 0.331 & 0.106 \\
+        PPO vs DQN & 0.020 & 0.016 & 0.186 & 0.267 & 0.108 & 0.157 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+}
