@@ -142,4 +142,4 @@ The experiments were run on an AMD Ryzen 9 7950X CPU with an NVIDIA RTX 4090 GPU
 
 ## Status
 
-The code in this release is the version used for the paper. Further clean-up (file names, comments, and structure) will follow in later commits; the `v1.0-ejor` tag will keep pointing to the version used for the paper.
+The code in this release is the version used for the paper. Further clean-up (file names, comments, and structure) will follow in later commits; the `v1.0` tag will keep pointing to the version used for the paper.
