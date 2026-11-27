@@ -2,9 +2,9 @@
 
 This repository contains the code and the per-run results for the paper
 
-> Shidi Deng, Maximilian Schiffer, and Martin Bichler. *Exploring Competitive and Collusive Behaviors in Algorithmic Pricing with Deep Reinforcement Learning.* European Journal of Operational Research (forthcoming).
+> Shidi Deng, Maximilian Schiffer, and Martin Bichler. *Exploring Competitive and Collusive Behaviors in Algorithmic Pricing with Deep Reinforcement Learning. Working paper.
 
-The version used for the paper is tagged as release **`v1.0-ejor`**.
+The version used for the paper is tagged as release **`v1.0`**.
 
 ## Repository structure
 
